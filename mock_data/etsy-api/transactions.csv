@@ -1,0 +1,20 @@
+transaction_id,receipt_id,listing_id,shop_id,buyer_user_id,title,quantity,price,shipping_cost,is_digital,variations,created_timestamp
+7201,6101,9401,6601,61101,KM-418 Structured Tote - GTFA Full-Aniline Leather - Oat,1,128.0,9.99,false,Color: Oat,2026-02-20T14:10:00
+7202,6102,9401,6601,61102,KM-418 Structured Tote - GTFA Full-Aniline Leather - Oat,1,128.0,9.99,false,Color: Oat,2026-03-05T11:45:00
+7203,6103,9401,6601,61103,KM-418 Structured Tote - GTFA Full-Aniline Leather - Oat,2,128.0,9.99,false,Color: Oat,2026-03-22T16:30:00
+7204,6104,9401,6601,61104,KM-418 Structured Tote - GTFA Full-Aniline Leather - Oat,1,138.0,9.99,false,Color: Oat,2026-04-25T09:20:00
+7205,6105,9401,6601,61105,KM-418 Structured Tote - GTFA Full-Aniline Leather - Oat,1,138.0,9.99,false,Color: Oat,2026-05-18T13:05:00
+7211,6111,9403,6601,61111,KM-418 Structured Tote - GTFA Full-Aniline Leather - Charcoal,1,128.0,9.99,false,Color: Charcoal,2026-02-28T10:00:00
+7212,6112,9403,6601,61112,KM-418 Structured Tote - GTFA Full-Aniline Leather - Charcoal,1,128.0,9.99,false,Color: Charcoal,2026-04-02T15:40:00
+7213,6113,9403,6601,61113,KM-418 Structured Tote - GTFA Full-Aniline Leather - Charcoal,1,138.0,9.99,false,Color: Charcoal,2026-04-30T12:15:00
+7214,6114,9403,6601,61114,KM-418 Structured Tote - GTFA Full-Aniline Leather - Charcoal,2,138.0,9.99,false,Color: Charcoal,2026-05-12T17:50:00
+7215,6115,9403,6601,61115,KM-418 Structured Tote - GTFA Full-Aniline Leather - Charcoal,1,138.0,9.99,false,Color: Charcoal,2026-06-02T10:30:00
+7221,6121,9402,6601,61121,KM-481 Mini Pouch - Cream,2,39.0,5.99,false,,2026-02-18T09:00:00
+7222,6122,9402,6601,61122,KM-481 Mini Pouch - Cream,1,39.0,5.99,false,,2026-03-10T14:25:00
+7223,6123,9402,6601,61123,KM-481 Mini Pouch - Cream,3,39.0,5.99,false,,2026-04-08T11:10:00
+7224,6124,9402,6601,61124,KM-481 Mini Pouch - Cream,2,39.0,5.99,false,,2026-05-20T16:45:00
+7225,6125,9402,6601,61125,KM-481 Mini Pouch - Cream,1,39.0,5.99,false,,2026-06-05T09:55:00
+7231,6131,9404,6601,61131,KM-410 Tech Sleeve - Charcoal,1,26.0,4.99,false,,2026-03-01T13:00:00
+7232,6132,9404,6601,61132,KM-410 Tech Sleeve - Charcoal,2,26.0,4.99,false,,2026-04-15T10:20:00
+7241,6141,9405,6601,61141,KM-420 Sling Bag - Black,1,92.0,7.99,false,,2026-03-12T15:30:00
+7242,6142,9405,6601,61142,KM-420 Sling Bag - Black,1,92.0,7.99,false,,2026-05-05T12:40:00

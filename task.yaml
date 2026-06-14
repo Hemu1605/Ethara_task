@@ -1,0 +1,13 @@
+difficulty: hard
+
+modalities: [text, image, document]
+
+l1: commerce_product
+
+l2: product_listing_qa
+
+task_type: multimodal_product_reconciliation
+
+required_apis: [etsy, amazon-seller]
+
+distractor_apis: [bigcommerce, woocommerce, instacart, doordash]
